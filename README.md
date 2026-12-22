@@ -15,3 +15,21 @@
 4. If anything breaks, use Kernel → **Restart & Run All**.
 
 No external libraries or files are required — everything uses plain Python data structures.
+
+`==========================================
+WEEKLY REPORT - MAMA LE GENERAL SHOP
+==========================================
+Mon: KES 685
+Tue: KES 1285
+Wed: KES 1670
+Thu: KES 460
+Fri: KES 1740
+Sat: KES 1750
+----------------------------------------
+Best day:      Sat (KES 1750)
+Week total:    KES 7590
+Top product:   Milk 500ml (13 units)
+Top customer:  Wanjiru (KES 2175)
+Week profit:   KES 1210
+Restock:       Eggs (tray), Soap Bar, Tea Leaves 250g
+==========================================`
